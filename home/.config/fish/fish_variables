@@ -1,0 +1,4 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export export:PKG_CONFIG_PATH
+SETUVAR fish_user_paths:/home/fuku/\x2elocal/bin
